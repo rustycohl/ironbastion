@@ -1,0 +1,6 @@
+{
+  "name": "Iron Bastion",
+  "description": "A 3D third-person tactical cover shooter with magnetic cover, smooth combat dodging, active reload, and intense wave combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
